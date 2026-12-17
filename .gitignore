@@ -1,4 +1,4 @@
-# build outputs
+# Build outputs
 build/
 bin/
 out/
@@ -12,14 +12,14 @@ lib/
 *.exe
 *.out
 
-# editor / tooling
+# Editor and tooling files
 .vscode/
 .idea/
 *.swp
 *~
 compile_commands.json
 
-# course / reference assets (never commit)
+# Reference assets
 *.pdf
 *.png
 *.jpg
@@ -31,6 +31,3 @@ compile_commands.json
 *.7z
 *.mp4
 *.avi
-
-# local state
-.workbuddy/
