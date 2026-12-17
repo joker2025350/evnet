@@ -45,7 +45,7 @@ int http_response(struct conn *c) {
 		"Content-Length: 82\r\n"		
 		"Content-Type: text/html\r\n"		
 		"Date: Tue, 30 Apr 2024 13:16:46 GMT\r\n\r\n"		
-		"<html><head><title>0voice.king</title></head><body><h1>King</h1></body></html>\r\n\r\n");
+		"<html><head><title>evnet.local</title></head><body><h1>Echo</h1></body></html>\r\n\r\n");
 #elif 0
 
 	int filefd = open("index.html", O_RDONLY);
