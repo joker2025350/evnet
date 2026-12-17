@@ -1,0 +1,36 @@
+# build outputs
+build/
+bin/
+out/
+lib/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+
+# editor / tooling
+.vscode/
+.idea/
+*.swp
+*~
+compile_commands.json
+
+# course / reference assets (never commit)
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.excalidraw
+*.zip
+*.rar
+*.7z
+*.mp4
+*.avi
+
+# local state
+.workbuddy/
