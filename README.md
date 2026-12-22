@@ -2,7 +2,7 @@
 
 面向 Linux 的 C/C++ 网络与并发基础库，基于 epoll 与 Reactor 模式构建。
 
-当前包含 network I/O、Reactor、协程、线程池与内存池组件，后续将补充其他池式资源、并发同步与诊断模块。
+当前包含 network I/O、Reactor、协程、线程池、内存池与 MySQL 连接池组件，后续将补充其他并发同步与诊断模块。
 
 ## 组件
 
@@ -13,6 +13,7 @@
 | `src/coroutine` | 协程上下文切换、I/O 钩子与异步 DNS 客户端 |
 | `src/pool/thread_pool` | 固定线程数的工作线程池与阻塞队列 |
 | `src/pool/memory_pool` | 分块内存池，支持小块切片分配、大块独立分配与整体重置 |
+| `src/pool/mysql_conn_pool` | 基于 MySQL C++ Connector 的异步连接池与查询回调 |
 | `src/client` | 多端口 epoll 压测客户端 |
 
 ## 目录结构
@@ -27,6 +28,7 @@
 │   │   └── reactor/
 │   └── pool/
 │       ├── memory_pool/
+│       ├── mysql_conn_pool/
 │       └── thread_pool/
 ├── LICENSE
 └── README.md
