@@ -15,6 +15,7 @@
 | `src/pool/memory_pool` | 分块内存池，支持小块切片分配、大块独立分配与整体重置 |
 | `src/pool/mysql_conn_pool` | 基于 MySQL C++ Connector 的异步连接池与查询回调 |
 | `src/sync/atomic_lock` | 原子操作封装、自旋锁与无锁跳表 |
+| `src/sync/queue` | 阻塞队列、单生产者多消费者无锁队列、消息队列与环形缓冲区 |
 | `src/client` | 多端口 epoll 压测客户端 |
 
 ## 目录结构
@@ -32,7 +33,8 @@
 │   │   ├── mysql_conn_pool/
 │   │   └── thread_pool/
 │   └── sync/
-│       └── atomic_lock/
+│       ├── atomic_lock/
+│       └── queue/
 ├── LICENSE
 └── README.md
 ```
