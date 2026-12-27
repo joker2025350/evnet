@@ -10,6 +10,7 @@
 |---|---|
 | `src/network/buffer` | 环形缓冲区、链式缓冲区与缓冲区驱动的 Reactor 服务端 |
 | `src/network/io` | 网络 I/O 模型与 TCP echo 服务端 |
+| `src/network/network_buffer` | 基于事件循环与消息缓冲区的 TCP 服务端源码 |
 | `src/network/reactor` | 基于 epoll 的 Reactor 服务端，含 HTTP 与 WebSocket 处理 |
 | `src/coroutine` | 协程上下文切换、I/O 钩子与异步 DNS 客户端 |
 | `src/pool/thread_pool` | 固定线程数的工作线程池与阻塞队列 |
@@ -31,6 +32,7 @@
 │   │   │   ├── chain_buffer/
 │   │   │   └── ring_buffer/
 │   │   ├── io/
+│   │   ├── network_buffer/
 │   │   └── reactor/
 │   ├── pool/
 │   │   ├── memory_pool/
