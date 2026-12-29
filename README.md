@@ -13,6 +13,7 @@
 | `src/network/network_buffer` | 基于事件循环与消息缓冲区的 TCP 服务端源码 |
 | `src/network/reactor` | 基于 epoll 的 Reactor 服务端，含 HTTP 与 WebSocket 处理 |
 | `src/network/timer` | 基于超时时刻有序表的定时器，与事件循环的 `epoll_wait` 超时联动 |
+| `src/network/timers` | 最小堆、红黑树、跳表与时间轮等独立定时器实现 |
 | `src/coroutine` | 协程上下文切换、I/O 钩子与异步 DNS 客户端 |
 | `src/pool/thread_pool` | 固定线程数的工作线程池与阻塞队列 |
 | `src/pool/memory_pool` | 分块内存池，支持小块切片分配、大块独立分配与整体重置 |
@@ -35,7 +36,8 @@
 │   │   ├── io/
 │   │   ├── network_buffer/
 │   │   ├── reactor/
-│   │   └── timer/
+│   │   ├── timer/
+│   │   └── timers/
 │   ├── pool/
 │   │   ├── memory_pool/
 │   │   ├── mysql_conn_pool/
